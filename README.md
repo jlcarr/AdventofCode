@@ -130,6 +130,14 @@ In the spirit of Project Euler's request to make solutions posting to be educati
 - **Answer**: 502447498690860
 - **Timing**: 0.006426811218261719
 
+### Day 12: Christmas Tree Farm
+#### Part 1
+- **Approach**: Solved using backtracking. The problem in general is a giant SAT problem, however it is a trick problem: every problem either trivially unsolvable (the number of spaces needed to be occupied by the presents surpasses the available floor space) or is quickly solved by backtracking.
+- **Answer**: 495
+- **Timing**: 101.63076281547546
+#### Part 2
+- **Approach**: Click a link.
+
 ## 2024 Solutions
 ### Day 1: Historian Hysteria
 #### Part 1

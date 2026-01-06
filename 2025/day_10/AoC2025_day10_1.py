@@ -1,5 +1,5 @@
 """
-Solution to Advent of Code 2025 day 10 part 2
+Solution to Advent of Code 2025 day 10 part 1
 
 Solved by turning the problem from binary to integers and finding the subset which XORs to the target by brute force.
 """
