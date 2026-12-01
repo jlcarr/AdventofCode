@@ -19,6 +19,17 @@ In the spirit of Project Euler's request to make solutions posting to be educati
 - I'm also adding a series of useful links to topics useful to each problem at the end.
 - On occasion I will consider different approaches to the problem: the one I end of using remains in the ```AoC[year]_day[day]_[part].py```, while the discarded/incomplete solution will be in another file.
 
+## 2026 Solutions
+### Day 1: Dusty Shed
+#### Part 1
+- **Approach**: Solved using Counter and sorted.
+- **Answer**: 392977760
+- **Timing**: 0.0008912086486816406
+#### Part 2
+- **Approach**: Same as part 1, just taking from the other side of the sorted list.
+- **Answer**: 93999312
+- **Timing**: 0.0006067752838134766
+
 ## 2025 Solutions
 ### Day 1: Secret Entrance
 #### Part 1
