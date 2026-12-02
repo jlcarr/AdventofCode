@@ -30,6 +30,16 @@ In the spirit of Project Euler's request to make solutions posting to be educati
 - **Answer**: 93999312
 - **Timing**: 0.0006067752838134766
 
+### Day 2: Fulminating Farmland
+#### Part 1
+- **Approach**: Solved by mapping roygbv to numbers and using direct counting up until the modular values were hit.
+- **Answer**: 3585
+- **Timing**: 0.0005958080291748047
+#### Part 2
+- **Approach**: Solved by counting the colors and greedily using them, counting back from the best, with modular arithmetic to track position.
+- **Answer**: 5977
+- **Timing**: 0.0008633136749267578
+
 ## 2025 Solutions
 ### Day 1: Secret Entrance
 #### Part 1
