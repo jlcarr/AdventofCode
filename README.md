@@ -1,4 +1,4 @@
-# AdventofCode
+# Advent of Code
 Solutions to the Advent of Code puzzles
 
 https://adventofcode.com  
@@ -39,6 +39,16 @@ In the spirit of Project Euler's request to make solutions posting to be educati
 - **Approach**: Solved by counting the colors and greedily using them, counting back from the best, with modular arithmetic to track position.
 - **Answer**: 5977
 - **Timing**: 0.0008633136749267578
+
+### Day 3: Foggy Forest
+#### Part 1
+- **Approach**: Solved by running through the array and looking for pairs further down the line, and checking if they have corresponding other corners.
+- **Answer**: 413
+- **Timing**: 0.006682872772216797
+#### Part 2
+- **Approach**: Solve similarly to part one, but looking for all other first quadrant vectors or pairs, then rotating going through the points to check for squares.
+- **Answer**: 2467
+- **Timing**: 2.437352180480957
 
 ## 2025 Solutions
 ### Day 1: Secret Entrance
