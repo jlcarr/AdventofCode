@@ -50,6 +50,16 @@ In the spirit of Project Euler's request to make solutions posting to be educati
 - **Answer**: 2467
 - **Timing**: 2.437352180480957
 
+### Day 4: Perilous Pier
+#### Part 1
+- **Approach**: Solved by for each entry running over candidate lengths up to the length of the target string and for each position checking the character would be unique or '?'.
+- **Answer**: 8101
+- **Timing**: 0.015223979949951172
+#### Part 2
+- **Approach**: Solved using the same method as part 2, but stripping newlines first, and making single list item of the input.
+- **Answer**: 1628
+- **Timing**: 0.05915021896362305
+
 ## 2025 Solutions
 ### Day 1: Secret Entrance
 #### Part 1
