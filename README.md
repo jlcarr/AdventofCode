@@ -60,6 +60,16 @@ In the spirit of Project Euler's request to make solutions posting to be educati
 - **Answer**: 1628
 - **Timing**: 0.05915021896362305
 
+### Day 5: Rhythmic Factory
+#### Part 1
+- **Approach**: Solved using search to a depth of 3, keeping track of all numbers found in a set, and states to search also in a set (depth strictly increases).
+- **Answer**: 16122
+- **Timing**: 0.0003662109375
+#### Part 2
+- **Approach**: Solved similar to part 1, but no longer capping depth, and discarding instructions that go over value limit.
+- **Answer**: 41730060
+- **Timing**: 0.01600170135498047
+
 ## 2025 Solutions
 ### Day 1: Secret Entrance
 #### Part 1
