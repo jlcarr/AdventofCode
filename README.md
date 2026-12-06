@@ -70,6 +70,16 @@ In the spirit of Project Euler's request to make solutions posting to be educati
 - **Answer**: 41730060
 - **Timing**: 0.01600170135498047
 
+### Day 6: Obscured Airfield
+#### Part 1
+- **Approach**: Solved by getting the corners by only having 2 edges, take one as a start and get a starting edge by traversing non-4-edge neighbors, then that immediately allows us to build up the grid row by row.
+- **Answer**: 603
+- **Timing**: 0.00514674186706543
+#### Part 2
+- **Approach**: Given the grid from part one, take all transformations, and compute the offset for 1, and see if it remains valid for 2 and 3.
+- **Answer**: 27,45
+- **Timing**: 0.009099960327148438
+
 ## 2025 Solutions
 ### Day 1: Secret Entrance
 #### Part 1
