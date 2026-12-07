@@ -80,6 +80,16 @@ In the spirit of Project Euler's request to make solutions posting to be educati
 - **Answer**: 27,45
 - **Timing**: 0.009099960327148438
 
+### Day 7: Lava Flows
+#### Part 1
+- **Approach**: Solved using numpy to build up the matrix of linear equations from the entries, and then it's linear least squares to solve the improperly constrained set of equations.
+- **Answer**: 10827,17550
+- **Timing**: 1.4292678833007812
+#### Part 2
+- **Approach**: Same as part 1, just changing target variable.
+- **Answer**: 13504,18329
+- **Timing**: 1.2475709915161133
+
 ## 2025 Solutions
 ### Day 1: Secret Entrance
 #### Part 1
