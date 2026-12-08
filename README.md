@@ -90,6 +90,16 @@ In the spirit of Project Euler's request to make solutions posting to be educati
 - **Answer**: 13504,18329
 - **Timing**: 1.2475709915161133
 
+### Day 8: Word Pass
+#### Part 1
+- **Approach**: Solved by constructing the string as described, using dynamic lists to avoid reallocation for concatenation.
+- **Answer**: fhpqmsdhpqnfqmfh
+- **Timing**: 0.0003552436828613281
+#### Part 2
+- **Approach**: Solved by recursion, finding the relative position of the target index in each block of n repetition then working back to where it came from in the previous n block.
+- **Answer**: mqnfsdqpqnfsdhpm
+- **Timing**: 31.97064781188965
+
 ## 2025 Solutions
 ### Day 1: Secret Entrance
 #### Part 1
