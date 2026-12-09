@@ -2,7 +2,7 @@
 Solution to Advent of Code 2026 day 8 part 2
 
 Solved by recursion, finding the relative position of the target index in each block of n repetition then working back to where it came from in the previous n block.
-More elegant solution my solving the quadratic equation properly
+More elegant solution by solving the quadratic equation properly
 """
 import time
 import sys
@@ -26,7 +26,7 @@ def solution(input_file):
 
 	# iabs >= len(seed) + n*(n+1)//2
 	# 0 >= (1/2)*n**2 + (1/2)*n + len(seed) - iabs
-	# -1 +- sqrt(1 + 4*2*(iabs - len(seed)))
+	# -1/2 +- sqrt(1/4 + 2*(iabs - len(seed)))
 
 	# Solving
 	def get_char_abs(iabs):
@@ -34,9 +34,7 @@ def solution(input_file):
 		if iabs < len(seed):
 			return seed[iabs]
 		#print('\t', len(seed) + n*(n+1)//2)
-		n = 0
-		while iabs >= len(seed) + n*(n+1)//2:
-			n += 1
+		n = int(0.5 + math.sqrt(0.25 + 2 * (iabs - len(seed))))
 
 		irel = iabs - (len(seed) + n*(n-1)//2)
 		#print('\t', irel, n - 1 - irel)

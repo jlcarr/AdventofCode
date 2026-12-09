@@ -98,7 +98,7 @@ In the spirit of Project Euler's request to make solutions posting to be educati
 #### Part 2
 - **Approach**: Solved by recursion, finding the relative position of the target index in each block of n repetition then working back to where it came from in the previous n block.
 - **Answer**: mqnfsdqpqnfsdhpm
-- **Timing**: 31.97064781188965
+- **Timing**: 0.0013158321380615234
 
 ## 2025 Solutions
 ### Day 1: Secret Entrance
