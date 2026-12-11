@@ -100,6 +100,16 @@ In the spirit of Project Euler's request to make solutions posting to be educati
 - **Answer**: mqnfsdqpqnfsdhpm
 - **Timing**: 0.0013158321380615234
 
+### Day 10: Icy Expanse
+#### Part 1
+- **Approach**: Solved using Dijkstra's algorithm on each robot at a time since it turns out they are all isolated from eachother.
+- **Answer**: 46464897024
+- **Timing**: 0.0057790279388427734
+#### Part 2
+- **Approach**: Solved by keep state as tuples of all robot positions, and using A* with max robot distance to the goal, distance precomputed as a distance field from running BFS from the targets.
+- **Answer**: 937186875
+- **Timing**: 21.99105429649353
+
 ## 2025 Solutions
 ### Day 1: Secret Entrance
 #### Part 1
