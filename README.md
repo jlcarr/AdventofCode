@@ -110,6 +110,16 @@ In the spirit of Project Euler's request to make solutions posting to be educati
 - **Answer**: 937186875
 - **Timing**: 21.99105429649353
 
+### Day 11: Sprawling Warehouse
+#### Part 1
+- **Approach**: Solved by simply applying the rules one at a time.
+- **Answer**: 8326563
+- **Timing**: 0.0007119178771972656
+#### Part 2
+- **Approach**: Solved by going through the instructions in inverse order, and noticing there are 2 possibilities on conditionals (they were applied or not) leading to a branch in prior values, which can be filtered to valid or not by the conditional. The number is larger, but we can group into a set of ranges, sorting and merging them after each step. Applying the conditional logic to the ranges may split them.
+- **Answer**: 133540831879376
+- **Timing**: 0.306171178817749
+
 ## 2025 Solutions
 ### Day 1: Secret Entrance
 #### Part 1
